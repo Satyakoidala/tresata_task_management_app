@@ -1,0 +1,60 @@
+.task-list-container {
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	gap: 15px;
+}
+
+.task-list-container .accordion-container {
+	border-bottom: none;
+}
+
+.task-list-container .accordion-panel {
+	padding: 0;
+}
+
+.task-list-container .accordion-trigger {
+	background-color: var(--powdered-blue);
+	font-weight: normal;
+}
+
+.task-list {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+
+.group-task-list-title {
+	margin-inline-end: 4px;
+}
+
+.empty-state {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 40px 20px;
+	font-size: 16px;
+	color: var(--text-muted);
+	text-align: center;
+	background-color: var(--bg-lighter);
+	border: 2px dashed var(--border-light);
+	border-radius: 4px;
+	min-height: 150px;
+	animation: fade-in 0.3s ease-out;
+}
+
+.no-tasks {
+	padding: 30px;
+	text-align: center;
+	color: var(--text-muted);
+}
+
+@keyframes fade-in {
+	from {
+		opacity: 0%;
+	}
+
+	to {
+		opacity: 100%;
+	}
+}

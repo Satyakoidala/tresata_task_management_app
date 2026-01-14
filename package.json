@@ -1,0 +1,67 @@
+{
+	"name": "tresata_task_management_app",
+	"version": "0.0.1",
+	"type": "module",
+	"description": "Hands-on task for Tresata",
+	"scripts": {
+		"start": "webpack-dev-server --env development",
+		"build": "webpack --env production",
+		"clean": "npm cache clean --force && rm -rf package-lock.json ./node_modules/ ./dist/",
+		"lint": "npm run lint:js && npm run lint:css",
+		"lint:js": "eslint src/**/*.{ts,tsx,js}",
+		"lint:css": "stylelint src/**/*.css",
+		"clean-install": "npm run clean && npm i",
+		"test": "test"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/Satyakoidala/tresata_task_management_app.git"
+	},
+	"keywords": [],
+	"author": "Koidala Veera Venkata Satya Sai",
+	"bugs": {
+		"url": "https://github.com/Satyakoidala/tresata_task_management_app/issues"
+	},
+	"homepage": "https://github.com/Satyakoidala/tresata_task_management_app#readme",
+	"devDependencies": {
+		"@babel/core": "^7.26.8",
+		"@babel/plugin-transform-runtime": "^7.26.8",
+		"@babel/preset-env": "^7.26.8",
+		"@babel/preset-react": "^7.26.3",
+		"@babel/preset-typescript": "^7.26.0",
+		"@babel/runtime": "^7.26.7",
+		"@svgr/webpack": "^8.1.0",
+		"@types/node": "^25.0.7",
+		"@types/react": "^19.2.8",
+		"@types/react-dom": "^19.2.3",
+		"@typescript-eslint/eslint-plugin": "^8.22.0",
+		"@typescript-eslint/parser": "^8.22.0",
+		"babel-loader": "^9.2.1",
+		"css-loader": "^7.1.2",
+		"eslint": "^9.20.0",
+		"eslint-config-prettier": "^10.0.1",
+		"eslint-plugin-import": "^2.31.0",
+		"eslint-plugin-jsx-a11y": "^6.10.2",
+		"eslint-plugin-prettier": "^5.2.3",
+		"eslint-plugin-react": "^7.37.4",
+		"eslint-plugin-react-hooks": "^5.1.0",
+		"html-webpack-plugin": "^5.6.3",
+		"prettier": "^3.4.2",
+		"style-loader": "^4.0.0",
+		"stylelint": "^16.14.1",
+		"stylelint-config-standard": "^37.0.0",
+		"stylelint-config-standard-scss": "^14.0.0",
+		"typescript": "^5.9.3",
+		"webpack": "^5.97.1",
+		"webpack-cli": "^6.0.1",
+		"webpack-dev-server": "^5.2.0",
+		"webpack-merge": "^6.0.1"
+	},
+	"dependencies": {
+		"react": "^18.2.0",
+		"react-dom": "^18.2.0"
+	},
+	"engines": {
+		"node": "^v18.0.0"
+	}
+}

@@ -1,0 +1,98 @@
+.task-input {
+	flex: 1;
+	margin-bottom: 18px;
+}
+
+.input-base {
+	border-color: var(--border-muted);
+}
+
+.input-base:focus {
+	border-color: var(--royal-blue);
+	box-shadow: 0 0 0 3px rgba(3 78 162 / 10%);
+}
+
+.input-base::placeholder {
+	color: var(--text-muted);
+}
+
+.btn-base {
+	border: 2px solid;
+}
+
+.btn-base.btn-primary {
+	float: inline-end;
+}
+
+.btn-base.btn-secondary {
+	background-color: var(--bg-light);
+	float: inline-start;
+}
+
+.task-form-modal-content {
+	position: fixed;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	background-color: white;
+	border-radius: 8px;
+	box-shadow: 0 8px 32px rgba(0 0 0 / 20%);
+	z-index: 1000;
+	width: 100%;
+	height: 100vh;
+}
+
+.task-form-modal-header {
+	display: flex;
+	align-items: center;
+	gap: 18px;
+	font-size: 20px;
+	color: white;
+	padding: 20px 30px;
+	background-color: var(--royal-blue);
+}
+
+.task-form-modal-header button {
+	background: none;
+	border: none;
+	cursor: pointer;
+	font-size: 24px;
+	color: white;
+	padding: 0;
+}
+
+.task-form {
+	padding: 30px;
+}
+
+textarea.input-base {
+	height: 100px;
+}
+
+.task-form .accordion-container {
+	border-bottom: none;
+	margin-top: -2px;
+}
+
+.task-form .accordion-trigger {
+	border: 2px solid var(--border-muted);
+	transition: border-color 0.3s ease;
+	border-radius: 4px;
+	margin-bottom: 16px;
+	font-weight: 400;
+}
+
+.task-form .accordion-panel {
+	border: 2px solid var(--border-muted);
+	padding-bottom: 0;
+	margin-bottom: 18px;
+}
+
+.task-form .task-status-button {
+	width: 100%;
+	padding: 1.25rem 1rem;
+	background-color: transparent;
+	font-size: 1rem;
+	border: unset;
+	text-align: start;
+}

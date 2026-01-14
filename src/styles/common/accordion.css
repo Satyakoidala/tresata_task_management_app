@@ -1,0 +1,46 @@
+.accordion-container {
+	border-bottom: 1px solid #e2e8f0;
+	width: 100%;
+}
+
+.accordion-trigger {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	width: 100%;
+	padding: 1.25rem 1rem;
+	background-color: transparent;
+	border: none;
+	cursor: pointer;
+	text-align: left;
+	font-size: 1rem;
+	font-weight: 600;
+	transition: background-color 0.2s ease;
+}
+
+.accordion-trigger:hover {
+	background-color: rgba(3, 78, 162, 5%);
+}
+
+.accordion-icon {
+	font-size: 0.8rem;
+	transition: transform 0.3s ease;
+}
+
+.accordion-icon-active {
+	transform: rotate(180deg);
+}
+
+.accordion-panel {
+	padding: 0 1rem 1.25rem;
+	max-height: 1000px;
+	opacity: 100%;
+	overflow: hidden;
+	transition: max-height 0.5s ease, opacity 0.3s ease;
+}
+
+.accordion-panel-hidden {
+	max-height: 0;
+	opacity: 0%;
+	padding: 0 1rem;
+}
