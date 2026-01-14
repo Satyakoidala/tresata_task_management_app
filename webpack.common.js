@@ -61,7 +61,7 @@ export default {
 	},
 	plugins: [
 		new HTMLWebpackPlugin({
-			title: "Page Title",
+			title: "Tresata Task Management App",
 			favicon: "",
 			filename: "index.html",
 			template: "src/pages/homepage.html",
